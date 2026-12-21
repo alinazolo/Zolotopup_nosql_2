@@ -6,4 +6,4 @@ pandas==3.0.3
 numpy==2.4.6
 tqdm==4.66.4
 pyarrow==23.0.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
